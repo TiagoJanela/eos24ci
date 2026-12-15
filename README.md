@@ -33,7 +33,7 @@ Below are the **Output Columns** of the model:
 | inorganic | integer | high | The molecule is an inorganic (1) molecule or not (0) |
 | organoheterocyclic | integer | high | The molecule contains a organoheterocyclic group (1) or not (0) |
 | benzenoid | integer | high | The molecule contains a benzenoid group (1) or not (0) |
-| organosulfur | integer | high | The molecule contains a organosulfur group (1) or not (0) |
+| organosulfur | integer | high | Number of carbon-sulfur atom pairs (CS or SC) in the SMILES string |
 | lipid | integer | high | The molecule contains a lipid group (1) or not (0) |
 | allene | integer | high | The molecule contains a allene group (1) or not (0) |
 | phenylpropanoids_and_polyketides | integer | high | The molecule contains a phenylpropanoids_and_polyketides group (1) or not (0) |
